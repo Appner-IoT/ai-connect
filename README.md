@@ -72,7 +72,7 @@ URL `https://mcp.appner.com/mcp`, then sign in.
 | --- | --- |
 | Operator | read devices, telemetry, geofences, alerts and commands |
 | Admin | the above, plus queue device commands (only when you ask) and read usage and the audit log |
-| Owner | the above, plus manage Grafana tokens |
+| Owner | the above, plus list Grafana tokens (new tokens are created in the Appner web app) |
 
 To disconnect, remove the connector or extension in your assistant, or ask your Appner
 administrator to remove your access.

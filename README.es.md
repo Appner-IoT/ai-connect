@@ -77,7 +77,7 @@ No hace falta instalar nada: agrega un conector personalizado con la URL
 | --- | --- |
 | Operador | consultar dispositivos, telemetría, geocercas, alertas y comandos |
 | Administrador | lo anterior, y además poner comandos en cola para los dispositivos (solo cuando tú lo pidas) y consultar el uso y el registro de auditoría |
-| Propietario | lo anterior, y además administrar los tokens de Grafana |
+| Propietario | lo anterior, y además ver los tokens de Grafana (los nuevos se crean en la app web de Appner) |
 
 Para desconectar, elimina el conector o la extensión en tu asistente, o pide al administrador de
 Appner de tu empresa que retire tu acceso.
