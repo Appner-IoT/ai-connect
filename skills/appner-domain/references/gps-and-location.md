@@ -19,7 +19,7 @@ If `last_seen` is old: the GPS is **stale last-known**, not current. Still not p
 
 ## Geofences
 
-Geofences (circle or polygon) are configured in control-plane. Tools: `list_geofences`, `get_geofence_devices` (inside/outside one fence), `get_device_geofences` (one device vs every fence), `get_device_geofence_history` (entries, exits and time inside for one device over a window of up to 7 days).
+Geofences (circle or polygon) are configured in control-plane. Each fence has a `scope` (`tenant` or selected groups and devices): only devices in scope are tracked, listed as inside or outside, and produce crossings and geofence alerts. A device outside the scope is never "in" the zone, even when its position is inside the shape. Tools: `list_geofences`, `get_geofence_devices` (inside/outside one fence), `get_device_geofences` (one device vs every fence), `get_device_geofence_history` (entries, exits and time inside for one device over a window of up to 7 days).
 
 - Current membership is computed from the device's **last known position**, not live. Always cite the returned `last_seen`.
 - `inside: null` / absent from both lists = the device never reported a position. That is **unknown**, not "outside".
