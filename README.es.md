@@ -24,14 +24,6 @@ geocercas, alertas, comandos a dispositivos) en menos pasos.
 
 Después ejecuta `/mcp`, elige **appner** e inicia sesión.
 
-El plugin agrega tres atajos:
-
-| Comando | Qué hace |
-| --- | --- |
-| `/appner-iot:fleet` | Resumen de la flota: totales, en línea y sin conexión, dispositivos que requieren atención |
-| `/appner-iot:offline [horas]` | Dispositivos que dejaron de reportar, primero los más urgentes |
-| `/appner-iot:where <dispositivo>` | Última ubicación conocida de un dispositivo, por nombre, IMEI o número de serie |
-
 ### Antigravity CLI y Gemini CLI
 
 Google reemplazó Gemini CLI por **Antigravity CLI** para las cuentas personales de Google
