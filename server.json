@@ -9,10 +9,6 @@
     "url": "https://github.com/Appner-IoT/ai-connect",
     "source": "github"
   },
-  "icons": [
-    { "src": "https://mcp.appner.com/icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
-    { "src": "https://mcp.appner.com/icon-180.png", "mimeType": "image/png", "sizes": ["180x180"] }
-  ],
   "remotes": [
     {
       "type": "streamable-http",
