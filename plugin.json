@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "appner",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Unified IoT Data & Intelligence Platform. Ask about your Appner fleet: device state, offline devices, telemetry history, geofences and alerts. Connects to your Appner company account over MCP with OAuth sign-in.",
   "author": {
     "name": "Appner IoT",
@@ -42,9 +42,7 @@
           "How many devices do I have, and how many are online?",
           "Which devices have not reported in the last 3 hours?",
           "Show a device's temperature over the last 24 hours with min, average and max."
-        ],
-        "logo": "./assets/icon.png",
-        "composerIcon": "./assets/icon.png"
+        ]
       },
       "review": {
         "commerce": false,
